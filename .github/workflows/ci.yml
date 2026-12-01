@@ -57,7 +57,7 @@ jobs:
           test -f html/js/utils.js
 
       - name: Basic JS syntax check with node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "20"
 
